@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-01-palovaroitinkysely-ohjeet",
+    "pvm": "2026-12-01",
+    "aihe": "Vinkit taloyhtiöille",
+    "otsikko": "SPEKin kysely: palovaroittimet asennettu, asukasohjeissa puutteita",
+    "teksti": "SPEK julkaisi palovaroitinpäivänä 1.12. kyselyn, johon vastasi 833 asukasta ja 171 taloyhtiön hallituksen jäsentä. Asukkaista 68 prosenttia oli saanut taloyhtiöltä ohjeita, mutta heistä vain noin neljännes oli saanut ohjeen siitä, miten ja minne viasta ilmoitetaan. Testaamisesta ohjeen oli saanut reilu puolet. SPEKin mukaan varoitin kuuluu jokaiseen makuuhuoneeseen, keittiöön sitä ei suositella. Asukkaan itse hankkimia lisälaitteita ei saa poistaa ilman lupaa.",
+    "lahde": "SPEK",
+    "lahde_url": "https://www.spek.fi/asunnoissa-on-palovaroittimet-mutta-ohjeita-puuttuu/"
+  },
+  {
+    "id": "2026-12-01-vaestonsuojien-kunto",
+    "pvm": "2026-12-01",
+    "aihe": "Lait ja määräykset",
+    "otsikko": "Kiinteistöliitto: valtaosa taloyhtiöiden väestönsuojista kelvollisia",
+    "teksti": "Kiinteistöliiton syys–lokakuussa tekemään kyselyyn vastasi 4 122 jäsentaloyhtiön edustajaa, valtaosin hallitusten jäseniä. Liiton mukaan runsas puolet väestönsuojista on varsin hyvässä kunnossa ja otettavissa käyttöön pelastuslain edellyttämässä 72 tunnissa. Heikommiksi arvioidut suojat ovat enimmäkseen 1960- ja 1970-luvun taloissa. Puolella vastaajista on suojan käyttöönottosuunnitelma, ja lähes kolmannes ei tiennyt, onko sellaista. Liitto kehottaa kertomaan asukkaille suojan sijainnista ja käytöstä esimerkiksi varautumispäivänä 7.2.2027. Valtionavustus suojien kunnostukseen on liiton mukaan pian haettavissa.",
+    "lahde": "Kiinteistöliitto (STT Info)",
+    "lahde_url": "https://www.sttinfo.fi/tiedote/72549135/suurin-osa-taloyhtioiden-vaestonsuojista-kelvollisessa-kunnossa?lang=fi"
+  },
+  {
     "id": "2026-11-16-aluevalvonta-pilotti",
     "pvm": "2026-11-16",
     "aihe": "Pelastuslaitoksen valvonta",
